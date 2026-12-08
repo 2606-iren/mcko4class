@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерактивный тренажер: Английский язык (4 класс, МЦКО)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <div class="header-content">
+            <p class="subject">АНГЛИЙСКИЙ ЯЗЫК · БАЗОВЫЙ УРОВЕНЬ</p>
+            <h1>Английский язык. МЦКО в 4 классе</h1>
+            <p class="subtitle">Решите пробник, потренируйте отдельные темы и разберите ошибки после работы.</p>
+        </div>
+        <div class="header-badge">
+            <p>Тренировочный вариант 2026</p>
+            <p>Материалы МЦКО</p>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <!-- Левая панель -->
+        <aside class="left-panel">
+            <h2>Карта варианта</h2>
+            <div class="variant-selector">
+                <label>Выберите вариант:</label>
+                <select id="variantSelect">
+                    <option value="0">Вариант 1 (Питомец и выходные)</option>
+                    <option value="1">Вариант 2 (Школа и хобби)</option>
+                </select>
+            </div>
+            
+            <div class="question-grid" id="questionGrid"></div>
+
+            <div class="legend">
+                <p><span class="dot active-dot"></span> Текущее задание</p>
+                <p><span class="dot filled-dot"></span> Ответ записан</p>
+            </div>
+
+            <button class="btn-secondary" id="resetBtn">↻ Сбросить прогресс</button>
+        </aside>
+
+        <!-- Центральная панель -->
+        <main class="center-panel">
+            <div class="task-nav">
+                <button class="nav-btn" id="prevBtn">← Назад</button>
+                <span id="taskCounter">Задание 1 из 4</span>
+                <button class="nav-btn" id="nextBtn">Вперед →</button>
+            </div>
+
+            <div class="task-content" id="taskContent"></div>
+
+            <div class="action-buttons">
+                <button class="btn-primary" id="checkBtn">Проверить ответы</button>
+                <button class="btn-primary" id="saveBtn" style="background:#4CAF50;">Сохранить ответ</button>
+            </div>
+
+            <div id="resultBox" class="result-box hidden"></div>
+        </main>
+
+        <!-- Правая панель -->
+        <aside class="right-panel">
+            <div class="timer-box">
+                <p>Осталось времени</p>
+                <h3 id="timer">45:00</h3>
+            </div>
+
+            <div class="progress-box">
+                <p>Выполнено заданий</p>
+                <h3><span id="answeredCount">0</span> / 4</h3>
+                <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+            </div>
+
+            <button class="btn-finish" id="finishBtn">Завершить работу</button>
+            <p class="save-note">После завершения скачайте результат в PDF.</p>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
